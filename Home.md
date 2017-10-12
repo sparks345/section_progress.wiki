@@ -1,3 +1,3 @@
 Welcome to the section_progress wiki!
 
-![](/sparks345/secttion_progress/section_progress.gif)
+![](https://raw.githubusercontent.com/sparks345/section_progress/master/section_progress.gif)
